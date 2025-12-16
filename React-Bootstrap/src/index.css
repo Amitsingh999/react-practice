@@ -1,0 +1,21 @@
+ul li{
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+li a{
+    text-decoration: none;
+    color: #333;
+}
+
+.sidebar-col {
+  background-color: #ffffff;
+  padding: 15px;
+  border-right: 1px solid #dee2e6;
+  margin-right: 50px;
+}
+
+.content-col {
+  background-color: #ffffff;
+  padding: 20px;
+}
